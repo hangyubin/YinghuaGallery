@@ -10,8 +10,6 @@
 
 > "映画集" 取"映像"+"画集"之意，寓意将美好的影像汇聚成集。
 
-![预览图](https://via.placeholder.com/800x400?text=YinghuaGallery+Preview)
-
 ## ✨ 核心特性
 
 ### 📁 智能目录管理
